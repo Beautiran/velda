@@ -1,0 +1,60 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, dark fantasy, dramatic lighting, rich colors",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate",
+ "jobs": [
+  {
+   "name": "por_fighter_11",
+   "w": 768,
+   "h": 1024,
+   "seed": 6002,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, slim, skinny, breastplate, cleavage",
+   "prompt": "1girl, (fat woman:1.3), (plus size:1.3), round face, thick neck, broad shoulders, polynesian, brown skin, curly black hair, 45 years old, thick padded gambeson under a dark blue tabard, steel pauldrons, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_12",
+   "w": 768,
+   "h": 1024,
+   "seed": 6003,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, beard, mustache, feathers, headdress, headband, jacket, modern clothes",
+   "prompt": "1boy, (old man:1.3), deep wrinkles, (long grey hair:1.3), (dark brown skin:1.4), native south american elder, clean shaven, (black eyepatch:1.4) over one eye, scarred veteran, chainmail and leather armor, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_10",
+   "w": 768,
+   "h": 1024,
+   "seed": 6005,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate",
+   "prompt": "1girl, wizard, east asian old woman, 70 years old, wrinkles, grey hair in a bun, round spectacles, dark purple robe, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_9",
+   "w": 768,
+   "h": 1024,
+   "seed": 6009,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate",
+   "prompt": "1girl, cleric, black old woman, african, dark brown skin, 65 years old, short white hair, white hood, blue vestments, golden cross necklace, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_9",
+   "w": 768,
+   "h": 1024,
+   "seed": 6013,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, long hair, makeup, lipstick, pale skin",
+   "prompt": "1other, (androgynous:1.4), (buzz cut:1.3), (freckles:1.3), brown skin, 30 years old, soft angular face, grey cloak and hood pushed back, dark leather armor, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_10",
+   "w": 768,
+   "h": 1024,
+   "seed": 6014,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, blood, red paint, hair stick, leather corset, zipper, bare arms",
+   "prompt": "1girl, rogue, vietnamese woman, southeast asian, tan skin, 40 years old, (large burn scar:1.5) across left cheek, scarred face, short black bob hair, dark wool cloak with hood, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background"
+  }
+ ]
+}

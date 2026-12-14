@@ -1,0 +1,168 @@
+{
+ "style": "(oil painting \\(medium\\):1.2), painterly, fantasy book illustration, medieval, dark fantasy, deep shadows, warm lantern light, rich colors, masterpiece",
+ "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects",
+ "jobs": [
+  {
+   "name": "cand16_intro3_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 10200,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman with (dark brown skin:1.4), (long black braided hair:1.3), (tan brown wool winter coat with cream fur collar:1.3), medium shot, holding up a (large old iron key:1.5) in front of her, serious face, standing before a small (arched ancient door:1.3) in a (rough grey stone tower wall:1.5), night, snow, lantern light",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, wooden house, log cabin, dog, christmas tree, hood up"
+  },
+  {
+   "name": "cand16_arrive3_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 10210,
+   "steps": 26,
+   "prompt": "underground goblin fortress hall, (red brick walls:1.6), (crimson stone:1.3), (tattered faded brown cloth banners:1.4), (huge ancient war drums with rawhide skins and wooden mallets:1.3), iron braziers with fire, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, drum kit, cymbals, modern drums, crosses, windows, taiko"
+  },
+  {
+   "name": "cand16_arrive4_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 10220,
+   "steps": 26,
+   "prompt": "dark rocky cave, (white silk threads strung across the whole cave:1.4), (many small colorful ribbons, buttons, beads and little trinkets tied onto the threads:1.5), like a wishing tree, warm amber lantern light, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, shoe, high heels, window, gate, door, brick wall, masonry"
+  },
+  {
+   "name": "cand16_arrive8_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 10230,
+   "steps": 26,
+   "prompt": "cottage kitchen at night, a (large wooden table:1.3) and (two tall wooden chairs:1.3) in the middle of the room, (wide bare plaster wall:1.5) behind the table, one small window with (a single oil lamp:1.4), crooked leaning beams, deep shadows, low angle view, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, sink, stove, ladder, paintings, picture frames, wall decorations, daylight"
+  },
+  {
+   "name": "cand16_release5_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 10240,
+   "steps": 26,
+   "prompt": "1boy, solo, (colossal frost giant:1.5) with (pale blue skin:1.6) and a long white beard, fur and leather clothes, huge hands, sitting slumped on the floor of a dark underground ice cave, (eyes closed:1.5), gentle smile, melting icicles, water dripping from his beard, an iron key on the ground in front",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, book, reading, sky, trees, forest, mountains, open eyes, human skin"
+  },
+  {
+   "name": "cand16_release7_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 10250,
+   "steps": 26,
+   "prompt": "1girl, solo, (black woman:1.5), (dark brown skin:1.5), black hair in a low bun, blacksmith, white linen shirt and brown leather apron, (looking down at a tiny silver ring held between finger and thumb:1.5), soft sad smile, anvil in front of her, glowing forge fire, underground smithy, medium close shot",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, pale skin, white skin, caucasian, looking at viewer, doorway, pointing"
+  },
+  {
+   "name": "cand16_intro3_d",
+   "w": 1024,
+   "h": 704,
+   "seed": 10201,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman with (dark brown skin:1.4), (long black braided hair:1.3), (tan brown wool winter coat with cream fur collar:1.3), medium shot, holding up a (large old iron key:1.5) in front of her, serious face, standing before a small (arched ancient door:1.3) in a (rough grey stone tower wall:1.5), night, snow, lantern light",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, wooden house, log cabin, dog, christmas tree, hood up"
+  },
+  {
+   "name": "cand16_arrive3_d",
+   "w": 1024,
+   "h": 704,
+   "seed": 10211,
+   "steps": 26,
+   "prompt": "underground goblin fortress hall, (red brick walls:1.6), (crimson stone:1.3), (tattered faded brown cloth banners:1.4), (huge ancient war drums with rawhide skins and wooden mallets:1.3), iron braziers with fire, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, drum kit, cymbals, modern drums, crosses, windows, taiko"
+  },
+  {
+   "name": "cand16_arrive4_d",
+   "w": 1024,
+   "h": 704,
+   "seed": 10221,
+   "steps": 26,
+   "prompt": "dark rocky cave, (white silk threads strung across the whole cave:1.4), (many small colorful ribbons, buttons, beads and little trinkets tied onto the threads:1.5), like a wishing tree, warm amber lantern light, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, shoe, high heels, window, gate, door, brick wall, masonry"
+  },
+  {
+   "name": "cand16_arrive8_d",
+   "w": 1024,
+   "h": 704,
+   "seed": 10231,
+   "steps": 26,
+   "prompt": "cottage kitchen at night, a (large wooden table:1.3) and (two tall wooden chairs:1.3) in the middle of the room, (wide bare plaster wall:1.5) behind the table, one small window with (a single oil lamp:1.4), crooked leaning beams, deep shadows, low angle view, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, sink, stove, ladder, paintings, picture frames, wall decorations, daylight"
+  },
+  {
+   "name": "cand16_release5_d",
+   "w": 1024,
+   "h": 704,
+   "seed": 10241,
+   "steps": 26,
+   "prompt": "1boy, solo, (colossal frost giant:1.5) with (pale blue skin:1.6) and a long white beard, fur and leather clothes, huge hands, sitting slumped on the floor of a dark underground ice cave, (eyes closed:1.5), gentle smile, melting icicles, water dripping from his beard, an iron key on the ground in front",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, book, reading, sky, trees, forest, mountains, open eyes, human skin"
+  },
+  {
+   "name": "cand16_release7_d",
+   "w": 1024,
+   "h": 704,
+   "seed": 10251,
+   "steps": 26,
+   "prompt": "1girl, solo, (black woman:1.5), (dark brown skin:1.5), black hair in a low bun, blacksmith, white linen shirt and brown leather apron, (looking down at a tiny silver ring held between finger and thumb:1.5), soft sad smile, anvil in front of her, glowing forge fire, underground smithy, medium close shot",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, pale skin, white skin, caucasian, looking at viewer, doorway, pointing"
+  },
+  {
+   "name": "cand16_intro3_e",
+   "w": 1024,
+   "h": 704,
+   "seed": 10202,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman with (dark brown skin:1.4), (long black braided hair:1.3), (tan brown wool winter coat with cream fur collar:1.3), medium shot, holding up a (large old iron key:1.5) in front of her, serious face, standing before a small (arched ancient door:1.3) in a (rough grey stone tower wall:1.5), night, snow, lantern light",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, wooden house, log cabin, dog, christmas tree, hood up"
+  },
+  {
+   "name": "cand16_arrive3_e",
+   "w": 1024,
+   "h": 704,
+   "seed": 10212,
+   "steps": 26,
+   "prompt": "underground goblin fortress hall, (red brick walls:1.6), (crimson stone:1.3), (tattered faded brown cloth banners:1.4), (huge ancient war drums with rawhide skins and wooden mallets:1.3), iron braziers with fire, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, drum kit, cymbals, modern drums, crosses, windows, taiko"
+  },
+  {
+   "name": "cand16_arrive4_e",
+   "w": 1024,
+   "h": 704,
+   "seed": 10222,
+   "steps": 26,
+   "prompt": "dark rocky cave, (white silk threads strung across the whole cave:1.4), (many small colorful ribbons, buttons, beads and little trinkets tied onto the threads:1.5), like a wishing tree, warm amber lantern light, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, shoe, high heels, window, gate, door, brick wall, masonry"
+  },
+  {
+   "name": "cand16_arrive8_e",
+   "w": 1024,
+   "h": 704,
+   "seed": 10232,
+   "steps": 26,
+   "prompt": "cottage kitchen at night, a (large wooden table:1.3) and (two tall wooden chairs:1.3) in the middle of the room, (wide bare plaster wall:1.5) behind the table, one small window with (a single oil lamp:1.4), crooked leaning beams, deep shadows, low angle view, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, sink, stove, ladder, paintings, picture frames, wall decorations, daylight"
+  },
+  {
+   "name": "cand16_release5_e",
+   "w": 1024,
+   "h": 704,
+   "seed": 10242,
+   "steps": 26,
+   "prompt": "1boy, solo, (colossal frost giant:1.5) with (pale blue skin:1.6) and a long white beard, fur and leather clothes, huge hands, sitting slumped on the floor of a dark underground ice cave, (eyes closed:1.5), gentle smile, melting icicles, water dripping from his beard, an iron key on the ground in front",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, book, reading, sky, trees, forest, mountains, open eyes, human skin"
+  },
+  {
+   "name": "cand16_release7_e",
+   "w": 1024,
+   "h": 704,
+   "seed": 10252,
+   "steps": 26,
+   "prompt": "1girl, solo, (black woman:1.5), (dark brown skin:1.5), black hair in a low bun, blacksmith, white linen shirt and brown leather apron, (looking down at a tiny silver ring held between finger and thumb:1.5), soft sad smile, anvil in front of her, glowing forge fire, underground smithy, medium close shot",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, pale skin, white skin, caucasian, looking at viewer, doorway, pointing"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, visible brush strokes, traditional media, dark fantasy, dramatic lighting, rich colors, concept art",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+ "jobs": [
+  {
+   "name": "icon_weapon_dagger",
+   "w": 640,
+   "h": 640,
+   "seed": 700,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single steel dagger with a leather wrapped grip, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_sword",
+   "w": 640,
+   "h": 640,
+   "seed": 701,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single steel longsword with a brass crossguard and leather grip, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_rapier",
+   "w": 640,
+   "h": 640,
+   "seed": 702,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single slender rapier with an ornate swept hilt guard, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_axe",
+   "w": 640,
+   "h": 640,
+   "seed": 703,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single battle axe with a wooden handle and a broad steel blade, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_mace",
+   "w": 640,
+   "h": 640,
+   "seed": 704,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single flanged steel mace with a wooden handle, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_spear",
+   "w": 640,
+   "h": 640,
+   "seed": 705,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single long spear with a steel head and wooden shaft, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_bow",
+   "w": 640,
+   "h": 640,
+   "seed": 706,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single wooden longbow with a string, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_staff",
+   "w": 640,
+   "h": 640,
+   "seed": 707,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single wizard's wooden staff topped with a glowing blue crystal, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_weapon_wand",
+   "w": 640,
+   "h": 640,
+   "seed": 708,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a single short magic wand with a glowing tip, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_hat",
+   "w": 640,
+   "h": 640,
+   "seed": 709,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a pointed blue wizard hat with a brim, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_helm",
+   "w": 640,
+   "h": 640,
+   "seed": 710,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a steel helmet with a nose guard, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_horned",
+   "w": 640,
+   "h": 640,
+   "seed": 711,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a steel viking helmet with two curved horns, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_greathelm",
+   "w": 640,
+   "h": 640,
+   "seed": 712,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a steel full-face great helm with a visor slit and a red plume, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_robe",
+   "w": 640,
+   "h": 640,
+   "seed": 713,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a folded blue cloth mage robe with gold trim, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_leather",
+   "w": 640,
+   "h": 640,
+   "seed": 714,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a brown leather cuirass with straps and studs, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_chain",
+   "w": 640,
+   "h": 640,
+   "seed": 715,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a chainmail hauberk shirt made of steel rings, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_plate",
+   "w": 640,
+   "h": 640,
+   "seed": 716,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a shining steel plate armor breastplate with pauldrons, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_buckler",
+   "w": 640,
+   "h": 640,
+   "seed": 717,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a small round steel buckler shield, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_round",
+   "w": 640,
+   "h": 640,
+   "seed": 718,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a round wooden shield with a steel rim and boss, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_kite",
+   "w": 640,
+   "h": 640,
+   "seed": 719,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a steel kite shield with a red cross, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_armor_tower",
+   "w": 640,
+   "h": 640,
+   "seed": 720,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a large rectangular steel tower shield with a red stripe, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_might",
+   "w": 640,
+   "h": 640,
+   "seed": 721,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large red ruby, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_vitality",
+   "w": 640,
+   "h": 640,
+   "seed": 722,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large green emerald, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_mind",
+   "w": 640,
+   "h": 640,
+   "seed": 723,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large blue sapphire, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_ward",
+   "w": 640,
+   "h": 640,
+   "seed": 724,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large yellow topaz, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_swift",
+   "w": 640,
+   "h": 640,
+   "seed": 725,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large cyan aquamarine, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_regen",
+   "w": 640,
+   "h": 640,
+   "seed": 726,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large lime green peridot, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_clarity",
+   "w": 640,
+   "h": 640,
+   "seed": 727,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large clear white diamond, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_vampire",
+   "w": 640,
+   "h": 640,
+   "seed": 728,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a dark gold ring with a large purple amethyst, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_ring_fortune",
+   "w": 640,
+   "h": 640,
+   "seed": 729,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a gold ring with a large bright yellow citrine and tiny gold coins, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_potion_health",
+   "w": 640,
+   "h": 640,
+   "seed": 730,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a glass flask with a cork stopper filled with glowing red liquid, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_potion_mana",
+   "w": 640,
+   "h": 640,
+   "seed": 731,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a glass flask with a cork stopper filled with glowing blue liquid, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_key_level",
+   "w": 640,
+   "h": 640,
+   "seed": 732,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, an ornate golden key with a decorative bow, game inventory item, object focus, centered"
+  },
+  {
+   "name": "icon_chest_closed",
+   "w": 768,
+   "h": 640,
+   "seed": 801,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a closed wooden treasure chest with iron bands and a golden lock, front view, object focus, centered"
+  },
+  {
+   "name": "icon_chest_open",
+   "w": 768,
+   "h": 640,
+   "seed": 802,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, an open wooden treasure chest overflowing with gold coins and gems, front view, object focus, centered"
+  },
+  {
+   "name": "icon_torch",
+   "w": 640,
+   "h": 768,
+   "seed": 803,
+   "steps": 22,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, no humans, a wall mounted iron torch sconce with a burning flame, front view, object focus, centered"
+  }
+ ]
+}

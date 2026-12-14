@@ -1,0 +1,13 @@
+# working pictures from the image model, including rejected ones
+art_raw/
+
+# the players' own saved games
+saves/
+
+# the old prototype and stray notes
+legacy/
+.server-info.txt
+
+__pycache__/
+*.pyc
+*.tmp

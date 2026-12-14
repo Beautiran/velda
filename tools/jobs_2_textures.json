@@ -1,0 +1,297 @@
+{
+ "style": "painting, textured, painterly",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+ "jobs": [
+  {
+   "name": "tex_wall_crypt",
+   "w": 768,
+   "h": 768,
+   "seed": 300,
+   "init": "art_raw/init/wall_crypt.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "old grey-blue stone brick wall, cracked, dusty, weathered, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_crypt",
+   "w": 768,
+   "h": 768,
+   "seed": 300,
+   "init": "art_raw/init/floor_crypt.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "grey flagstone floor, worn cracked stone tiles, dust, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_crypt",
+   "w": 768,
+   "h": 768,
+   "seed": 300,
+   "init": "art_raw/init/ceil_crypt.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark grey rough stone masonry ceiling, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_sewers",
+   "w": 768,
+   "h": 768,
+   "seed": 301,
+   "init": "art_raw/init/wall_sewers.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "mossy green-grey brick wall, damp, slimy, moss patches, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_sewers",
+   "w": 768,
+   "h": 768,
+   "seed": 301,
+   "init": "art_raw/init/floor_sewers.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "wet mossy flagstones, puddles, green slime, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_sewers",
+   "w": 768,
+   "h": 768,
+   "seed": 301,
+   "init": "art_raw/init/ceil_sewers.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark damp stone ceiling covered in moss, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_keep",
+   "w": 768,
+   "h": 768,
+   "seed": 302,
+   "init": "art_raw/init/wall_keep.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "red brick castle wall, weathered, cracked mortar, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_keep",
+   "w": 768,
+   "h": 768,
+   "seed": 302,
+   "init": "art_raw/init/floor_keep.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "tan ochre flagstone floor, worn and dusty, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_keep",
+   "w": 768,
+   "h": 768,
+   "seed": 302,
+   "init": "art_raw/init/ceil_keep.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark red-brown wooden ceiling planks, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_caverns",
+   "w": 768,
+   "h": 768,
+   "seed": 303,
+   "init": "art_raw/init/wall_caverns.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "brown rough cave rock wall, natural stone, cracks, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_caverns",
+   "w": 768,
+   "h": 768,
+   "seed": 303,
+   "init": "art_raw/init/floor_caverns.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "brown dirt and pebbles cave floor, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_caverns",
+   "w": 768,
+   "h": 768,
+   "seed": 303,
+   "init": "art_raw/init/ceil_caverns.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark brown rough cave rock ceiling, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_frozen",
+   "w": 768,
+   "h": 768,
+   "seed": 304,
+   "init": "art_raw/init/wall_frozen.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "frozen pale blue stone brick wall, frost, ice crystals, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_frozen",
+   "w": 768,
+   "h": 768,
+   "seed": 304,
+   "init": "art_raw/init/floor_frozen.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "pale blue frosted flagstones, ice, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_frozen",
+   "w": 768,
+   "h": 768,
+   "seed": 304,
+   "init": "art_raw/init/ceil_frozen.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "frosted blue stone ceiling, ice, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_grotto",
+   "w": 768,
+   "h": 768,
+   "seed": 305,
+   "init": "art_raw/init/wall_grotto.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "purple rocky cave wall with glowing fungus and moss, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_grotto",
+   "w": 768,
+   "h": 768,
+   "seed": 305,
+   "init": "art_raw/init/floor_grotto.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark purple stone floor with fungus patches, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_grotto",
+   "w": 768,
+   "h": 768,
+   "seed": 305,
+   "init": "art_raw/init/ceil_grotto.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark purple rock ceiling, spores, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_forge",
+   "w": 768,
+   "h": 768,
+   "seed": 306,
+   "init": "art_raw/init/wall_forge.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "black basalt brick wall with glowing orange cracks, soot, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_forge",
+   "w": 768,
+   "h": 768,
+   "seed": 306,
+   "init": "art_raw/init/floor_forge.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark stone floor with ash and glowing embers, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_forge",
+   "w": 768,
+   "h": 768,
+   "seed": 306,
+   "init": "art_raw/init/ceil_forge.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "black soot covered stone ceiling, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_wall_sanctum",
+   "w": 768,
+   "h": 768,
+   "seed": 307,
+   "init": "art_raw/init/wall_sanctum.png",
+   "denoise": 0.62,
+   "steps": 26,
+   "prompt": "black obsidian brick wall with faint red glowing lines, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_floor_sanctum",
+   "w": 768,
+   "h": 768,
+   "seed": 307,
+   "init": "art_raw/init/floor_sanctum.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "black polished stone floor with red runes, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_ceil_sanctum",
+   "w": 768,
+   "h": 768,
+   "seed": 307,
+   "init": "art_raw/init/ceil_sanctum.png",
+   "denoise": 0.6,
+   "steps": 26,
+   "prompt": "dark obsidian ceiling with red glow, flat texture, front view, even lighting, no objects",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, perspective, scene, building, arch, window, door, people, creature, text, object, lamp"
+  },
+  {
+   "name": "tex_door_locked",
+   "w": 768,
+   "h": 768,
+   "seed": 401,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "no humans, heavy wooden dungeon door with iron bands and a big iron padlock set in a stone archway, flat front view, centered, symmetrical, stone wall around it"
+  },
+  {
+   "name": "tex_door_open",
+   "w": 768,
+   "h": 768,
+   "seed": 402,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "no humans, open stone archway doorway with stone stairs leading down into warm golden light, flat front view, centered, symmetrical, stone wall around it"
+  },
+  {
+   "name": "tex_stairs_up",
+   "w": 768,
+   "h": 768,
+   "seed": 403,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "no humans, stone archway with a stone staircase going up into cool blue daylight, flat front view, centered, symmetrical, stone wall around it"
+  }
+ ]
+}

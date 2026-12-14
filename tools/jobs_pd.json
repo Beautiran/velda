@@ -1,0 +1,39 @@
+{
+ "style": "",
+ "negative": "photo, photograph, photorealistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, scenery, background, ground, shadow, cropped, nude, underwear, shorts, bare skin",
+ "jobs": [
+  {
+   "name": "pd_male_plate_d55",
+   "w": 768,
+   "h": 1024,
+   "seed": 5001,
+   "steps": 28,
+   "init": "art_raw/init/hero_male_base.png",
+   "denoise": 0.55,
+   "negative": "photo, photograph, photorealistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, scenery, background, ground, shadow, cropped, nude, underwear, shorts, bare skin",
+   "prompt": "(plain white background:1.5), digital painting, detailed fantasy illustration, 1boy, solo, full body, standing, front view, same pose, wearing full steel plate armor with leather straps, steel gauntlets, greaves and steel boots"
+  },
+  {
+   "name": "pd_male_plate_d70",
+   "w": 768,
+   "h": 1024,
+   "seed": 5001,
+   "steps": 28,
+   "init": "art_raw/init/hero_male_base.png",
+   "denoise": 0.7,
+   "negative": "photo, photograph, photorealistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, scenery, background, ground, shadow, cropped, nude, underwear, shorts, bare skin",
+   "prompt": "(plain white background:1.5), digital painting, detailed fantasy illustration, 1boy, solo, full body, standing, front view, same pose, wearing full steel plate armor with leather straps, steel gauntlets, greaves and steel boots"
+  },
+  {
+   "name": "pd_male_robe_d60",
+   "w": 768,
+   "h": 1024,
+   "seed": 5002,
+   "steps": 28,
+   "init": "art_raw/init/hero_male_base.png",
+   "denoise": 0.6,
+   "negative": "photo, photograph, photorealistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, scenery, background, ground, shadow, cropped, nude, underwear, shorts, bare skin",
+   "prompt": "(plain white background:1.5), digital painting, detailed fantasy illustration, 1boy, solo, full body, standing, front view, same pose, wearing a long blue wizard robe with gold trim and leather boots"
+  }
+ ]
+}

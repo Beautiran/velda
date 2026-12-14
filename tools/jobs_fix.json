@@ -1,0 +1,24 @@
+{
+ "style": "",
+ "negative": "",
+ "jobs": [
+  {
+   "name": "mon_wolf",
+   "w": 1024,
+   "h": 768,
+   "seed": 4301,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, ground, grass, shadow, cropped, out of frame, cut off tail, (pedestal:1.7), (stand:1.7), (base:1.7), (display base:1.7), (platform:1.6), (disc:1.5), (figurine:1.6), (statue:1.5), (toy:1.5), (miniature:1.5)",
+   "prompt": "(plain white background:1.6), (simple background:1.5), isolated on white, floating cutout, dire wolf, huge grey wolf, snarling, fangs, whole body visible with the full tail, small figure centered with plenty of empty white space around it, front three-quarter view, standing on nothing, no humans"
+  },
+  {
+   "name": "icon_chest_closed",
+   "w": 768,
+   "h": 640,
+   "seed": 4302,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, ground, shadow, (open lid:1.8), (open:1.7), (raised lid:1.7), (spoon:1.6), (stick:1.5), (coins:1.5), (gold:1.4), (contents:1.4)",
+   "prompt": "(plain white background:1.6), (simple background:1.5), isolated on white, floating cutout, a wooden treasure chest with the lid firmly closed and shut, iron bands and a golden lock, front view, object only, nothing else, no humans"
+  }
+ ]
+}

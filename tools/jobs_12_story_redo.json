@@ -1,0 +1,262 @@
+{
+ "style": "(oil painting \\(medium\\):1.2), painterly, fantasy book illustration, medieval, dark fantasy, deep shadows, warm lantern light, rich colors, masterpiece",
+ "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, modern clothes, electric lamp, lampshade, kitchen sink, stove, mask on face, surgical mask, santa claus",
+ "jobs": [
+  {
+   "name": "story_intro2_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9400,
+   "steps": 26,
+   "prompt": "2girls, at a cottage doorway at night, snow, left woman has (dark brown skin:1.4) and (long grey braid:1.3) and (blue wool cloak:1.3), sad worried face, holding an oil lamp, right woman has (curly red hair:1.3) and cream knitted shawl, polite puzzled smile, medieval peasant dresses, long sleeves"
+  },
+  {
+   "name": "story_intro3_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9410,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman with (dark brown skin:1.4), (long grey braid:1.3), (blue wool cloak:1.3), medieval, holding up a (large old iron key:1.4) and a lantern, small arched ancient door at the foot of a stone bell tower, dark stairs going down, night, snow"
+  },
+  {
+   "name": "story_arrive2_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9420,
+   "steps": 26,
+   "prompt": "(black water:1.5), dark flooded stone sewer tunnel, inky black canal, ghostly pale green wisps rising from the water, green mist, dripping arches, gloomy, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive3_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9430,
+   "steps": 26,
+   "prompt": "huge underground goblin fortress hall, (red brick walls:1.4), tattered brown war banners, (giant war drums:1.4) with leather skins and drumsticks on wooden stands, iron braziers, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive4_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9440,
+   "steps": 26,
+   "prompt": "rough natural cave, (thick white spider silk strung between rocks:1.3), small keepsakes hanging knotted in the silk threads, (buttons, coloured ribbons, a small leather child shoe:1.2), amber light, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive7_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9450,
+   "steps": 26,
+   "prompt": "underground blacksmith forge, anvil with hammer, roaring furnace, (wall covered with hundreds of hanging old keys:1.5), skeleton keys on hooks in rows, sparks, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive8_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9460,
+   "steps": 26,
+   "prompt": "surreal giant kitchen in darkness, (oversized towering wooden table and two huge chairs:1.3), crooked leaning walls, a child's chalk drawing on the wall, one small oil lamp burning low in a black window, closed door with a line of light under it, night, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_release4_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9470,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman ranger, brown leather hooded coat, kneeling in a cave, (open palm showing a small blue button:1.4), sad grateful face looking at her hand, (white spider silk threads all around:1.3), small friendly spiders, close view"
+  },
+  {
+   "name": "story_release5_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9480,
+   "steps": 26,
+   "prompt": "1boy, solo, (colossal giant:1.4) filling an ice cavern, towering over tiny pine trees and barrels, frost giant with pale blue skin, long white beard, fur and leather, sitting slumped, eyes closed, small content smile, melting icicles dripping, low angle view"
+  },
+  {
+   "name": "story_release6_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9490,
+   "steps": 26,
+   "prompt": "1other, solo, androgynous healer, freckles, short silver hair with (small violet mushrooms growing in hair:1.4), long green high collared robe, bare face, gentle regretful eyes, holding out an iron key, dim grotto of fading purple mushrooms, close view"
+  },
+  {
+   "name": "story_release7_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9500,
+   "steps": 26,
+   "prompt": "1girl, solo, strong adult woman blacksmith with (very dark brown skin:1.5) and short black coily hair, linen shirt and leather apron, holding up a (tiny silver ring between finger and thumb:1.4) in orange forge light, tearful soft smile, anvil, close view"
+  },
+  {
+   "name": "story_end1_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9510,
+   "steps": 26,
+   "prompt": "still life, a (small golden crown:1.5) resting on a wooden floor beside a lit (old brass oil lantern:1.3), pale glowing motes rising, darkness all around, close view, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_end2_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9520,
+   "steps": 26,
+   "prompt": "1girl, solo, (translucent glowing spirit:1.3) of a tall woman with very long pale hair, long high collared medieval dress, kneeling on a wooden floor beside an oil lantern, reaching out one hand tenderly, golden particles, dark room"
+  },
+  {
+   "name": "story_end3_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9530,
+   "steps": 26,
+   "prompt": "2girls, only two women, embracing tightly and laughing with joy, one has (dark brown skin:1.4) long grey braid and blue wool cloak, the other (curly red hair:1.3) and cream shawl, medieval town square, tall bell tower behind, spring morning, blossom"
+  },
+  {
+   "name": "story_nameless1_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9540,
+   "steps": 26,
+   "prompt": "(hundreds of small glowing white birds made of light:1.5) flying upward in a spiral from a fallen golden crown on the steps of an empty black throne, dark cathedral-like sanctum, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_nameless2_b",
+   "w": 1024,
+   "h": 704,
+   "seed": 9550,
+   "steps": 26,
+   "prompt": "close view of a frosted cottage window from outside at night, a single (lit oil lamp on the windowsill:1.5) glowing behind the glass, falling snow, dark blue night, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_intro2_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9401,
+   "steps": 26,
+   "prompt": "2girls, at a cottage doorway at night, snow, left woman has (dark brown skin:1.4) and (long grey braid:1.3) and (blue wool cloak:1.3), sad worried face, holding an oil lamp, right woman has (curly red hair:1.3) and cream knitted shawl, polite puzzled smile, medieval peasant dresses, long sleeves"
+  },
+  {
+   "name": "story_intro3_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9411,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman with (dark brown skin:1.4), (long grey braid:1.3), (blue wool cloak:1.3), medieval, holding up a (large old iron key:1.4) and a lantern, small arched ancient door at the foot of a stone bell tower, dark stairs going down, night, snow"
+  },
+  {
+   "name": "story_arrive2_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9421,
+   "steps": 26,
+   "prompt": "(black water:1.5), dark flooded stone sewer tunnel, inky black canal, ghostly pale green wisps rising from the water, green mist, dripping arches, gloomy, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive3_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9431,
+   "steps": 26,
+   "prompt": "huge underground goblin fortress hall, (red brick walls:1.4), tattered brown war banners, (giant war drums:1.4) with leather skins and drumsticks on wooden stands, iron braziers, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive4_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9441,
+   "steps": 26,
+   "prompt": "rough natural cave, (thick white spider silk strung between rocks:1.3), small keepsakes hanging knotted in the silk threads, (buttons, coloured ribbons, a small leather child shoe:1.2), amber light, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive7_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9451,
+   "steps": 26,
+   "prompt": "underground blacksmith forge, anvil with hammer, roaring furnace, (wall covered with hundreds of hanging old keys:1.5), skeleton keys on hooks in rows, sparks, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_arrive8_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9461,
+   "steps": 26,
+   "prompt": "surreal giant kitchen in darkness, (oversized towering wooden table and two huge chairs:1.3), crooked leaning walls, a child's chalk drawing on the wall, one small oil lamp burning low in a black window, closed door with a line of light under it, night, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_release4_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9471,
+   "steps": 26,
+   "prompt": "1girl, solo, adult woman ranger, brown leather hooded coat, kneeling in a cave, (open palm showing a small blue button:1.4), sad grateful face looking at her hand, (white spider silk threads all around:1.3), small friendly spiders, close view"
+  },
+  {
+   "name": "story_release5_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9481,
+   "steps": 26,
+   "prompt": "1boy, solo, (colossal giant:1.4) filling an ice cavern, towering over tiny pine trees and barrels, frost giant with pale blue skin, long white beard, fur and leather, sitting slumped, eyes closed, small content smile, melting icicles dripping, low angle view"
+  },
+  {
+   "name": "story_release6_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9491,
+   "steps": 26,
+   "prompt": "1other, solo, androgynous healer, freckles, short silver hair with (small violet mushrooms growing in hair:1.4), long green high collared robe, bare face, gentle regretful eyes, holding out an iron key, dim grotto of fading purple mushrooms, close view"
+  },
+  {
+   "name": "story_release7_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9501,
+   "steps": 26,
+   "prompt": "1girl, solo, strong adult woman blacksmith with (very dark brown skin:1.5) and short black coily hair, linen shirt and leather apron, holding up a (tiny silver ring between finger and thumb:1.4) in orange forge light, tearful soft smile, anvil, close view"
+  },
+  {
+   "name": "story_end1_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9511,
+   "steps": 26,
+   "prompt": "still life, a (small golden crown:1.5) resting on a wooden floor beside a lit (old brass oil lantern:1.3), pale glowing motes rising, darkness all around, close view, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_end2_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9521,
+   "steps": 26,
+   "prompt": "1girl, solo, (translucent glowing spirit:1.3) of a tall woman with very long pale hair, long high collared medieval dress, kneeling on a wooden floor beside an oil lantern, reaching out one hand tenderly, golden particles, dark room"
+  },
+  {
+   "name": "story_end3_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9531,
+   "steps": 26,
+   "prompt": "2girls, only two women, embracing tightly and laughing with joy, one has (dark brown skin:1.4) long grey braid and blue wool cloak, the other (curly red hair:1.3) and cream shawl, medieval town square, tall bell tower behind, spring morning, blossom"
+  },
+  {
+   "name": "story_nameless1_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9541,
+   "steps": 26,
+   "prompt": "(hundreds of small glowing white birds made of light:1.5) flying upward in a spiral from a fallen golden crown on the steps of an empty black throne, dark cathedral-like sanctum, (no humans:1.3), still scenery"
+  },
+  {
+   "name": "story_nameless2_c",
+   "w": 1024,
+   "h": 704,
+   "seed": 9551,
+   "steps": 26,
+   "prompt": "close view of a frosted cottage window from outside at night, a single (lit oil lamp on the windowsill:1.5) glowing behind the glass, falling snow, dark blue night, (no humans:1.3), still scenery"
+  }
+ ]
+}

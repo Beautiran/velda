@@ -1,0 +1,285 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, visible brush strokes, traditional media, dark fantasy, dramatic lighting, rich colors, concept art",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+ "jobs": [
+  {
+   "name": "mon_rat",
+   "w": 1024,
+   "h": 768,
+   "seed": 500,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, giant rat, huge sewer rat with brown fur, red eyes, bared yellow fangs, hunched, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_skeleton",
+   "w": 768,
+   "h": 1024,
+   "seed": 501,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, undead skeleton warrior, bare bones, rusty sword and cracked round shield, glowing orange eyes, tattered cloth, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_kobold",
+   "w": 768,
+   "h": 1024,
+   "seed": 502,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, kobold, small reptilian dog-faced humanoid, red-brown scaly skin, ragged clothes, holding a wooden club, snarling, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_boneWarden",
+   "w": 768,
+   "h": 1024,
+   "seed": 503,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, skeleton warden boss, large skeleton in rusted horned iron helmet with a crown, huge greatsword, tattered black cloak, glowing red eyes, imposing, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_slime",
+   "w": 1024,
+   "h": 768,
+   "seed": 504,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, green slime monster, gelatinous translucent blob with two eyes, dripping, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_ratman",
+   "w": 768,
+   "h": 1024,
+   "seed": 505,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, ratman, humanoid rat in ragged leather armor holding a rusty short sword, yellow eyes, standing upright, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_zombie",
+   "w": 768,
+   "h": 1024,
+   "seed": 506,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, swamp zombie, rotting green skin, torn clothes, mouth open, arms hanging, moss and mud, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_oozeKing",
+   "w": 1024,
+   "h": 768,
+   "seed": 507,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, ooze king, huge green slime blob wearing a golden crown, bubbles, several eyes, gelatinous, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_goblin",
+   "w": 768,
+   "h": 1024,
+   "seed": 508,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, goblin, small green skin, big pointed ears, leather armor, wooden club, grinning, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_hobgoblin",
+   "w": 768,
+   "h": 1024,
+   "seed": 509,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, hobgoblin soldier, orange-red skin, iron helmet, red armor, axe, disciplined, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_wolf",
+   "w": 1024,
+   "h": 768,
+   "seed": 510,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, dire wolf, huge grey wolf, snarling, fangs, front view, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_cavespider",
+   "w": 1024,
+   "h": 768,
+   "seed": 511,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, giant cave spider, brown and black hairy, eight legs, red eyes, fangs, front view, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_bear",
+   "w": 1024,
+   "h": 768,
+   "seed": 512,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, cave bear, huge brown bear, roaring, claws, front view, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_troglodyte",
+   "w": 768,
+   "h": 1024,
+   "seed": 513,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, troglodyte, grey scaly humanoid cave dweller with a head crest, claws, loincloth, hunched, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_broodmother",
+   "w": 1024,
+   "h": 768,
+   "seed": 514,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, giant spider queen, huge dark purple spider with golden markings, many yellow eyes, egg sac, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_icewraith",
+   "w": 768,
+   "h": 1024,
+   "seed": 515,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, ice wraith, ghostly spirit made of frost, pale blue hooded robe, glowing white eyes, ethereal, floating, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_frostwolf",
+   "w": 1024,
+   "h": 768,
+   "seed": 516,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, frost wolf, white and blue fur, icy fangs, glowing blue eyes, front view, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_frozenDead",
+   "w": 768,
+   "h": 1024,
+   "seed": 517,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, frozen skeleton warrior covered in ice and frost, blue glow in eye sockets, rusty sword, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_frostGiant",
+   "w": 768,
+   "h": 1024,
+   "seed": 518,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, frost giant, huge blue-skinned giant with a white beard, fur and iron armor, great axe, icicles, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_sporeSlime",
+   "w": 1024,
+   "h": 768,
+   "seed": 519,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, purple spore slime, gelatinous blob with glowing mushrooms growing on it, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_myconid",
+   "w": 768,
+   "h": 1024,
+   "seed": 520,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, myconid mushroom man, humanoid fungus creature with a purple mushroom cap head, pale body, floating spores, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_venomspider",
+   "w": 1024,
+   "h": 768,
+   "seed": 521,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, venomous green spider, toxic green body with yellow markings, dripping fangs, magenta eyes, front view, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_sporeLord",
+   "w": 768,
+   "h": 1024,
+   "seed": 522,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, mushroom lord, giant fungal humanoid king with a huge magenta mushroom cap crown, floating spores, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_fireImp",
+   "w": 768,
+   "h": 1024,
+   "seed": 523,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, fire imp, small red demon with horns and bat wings, flames on its body, yellow eyes, grinning, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_lavaSlime",
+   "w": 1024,
+   "h": 768,
+   "seed": 524,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, lava slime, molten orange magma blob, glowing, cracks of fire, dripping, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_golem",
+   "w": 768,
+   "h": 1024,
+   "seed": 525,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, iron golem, giant animated iron statue, rivets, glowing orange eyes, heavy fists, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_forgeTyrant",
+   "w": 768,
+   "h": 1024,
+   "seed": 526,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, forge tyrant, huge fire demon blacksmith lord, molten skin, black armor, horned helmet, giant hammer, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_wraith",
+   "w": 768,
+   "h": 1024,
+   "seed": 527,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, wraith, hooded purple shadow spirit, glowing red eyes, tattered robe, floating, no legs, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_demon",
+   "w": 768,
+   "h": 1024,
+   "seed": 528,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, horned demon, crimson skin, bat wings, big sword, glowing yellow eyes, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_watcher",
+   "w": 1024,
+   "h": 768,
+   "seed": 529,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, floating eyeball monster, one giant green eye, many small eyestalks, tentacles, fangs, no humans, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "mon_lichKing",
+   "w": 768,
+   "h": 1024,
+   "seed": 530,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, lich king, skeletal sorcerer king, golden crown, purple robes, staff with green flame, glowing green eyes, full body, solo, front view facing the viewer"
+  }
+ ]
+}

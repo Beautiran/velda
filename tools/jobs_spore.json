@@ -1,0 +1,33 @@
+{
+ "style": "",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, shadow, cropped, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (screen:1.6), (monitor:1.7), (picture frame:1.8), (gradient:1.4), (green leaves:1.4), (grass:1.5), (child:1.5), (girl:1.5), (nude:1.6)",
+ "jobs": [
+  {
+   "name": "cand_sporelord_0",
+   "w": 768,
+   "h": 1024,
+   "seed": 8100,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, shadow, cropped, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (screen:1.6), (monitor:1.7), (picture frame:1.8), (gradient:1.4), (green leaves:1.4), (grass:1.5), (child:1.5), (girl:1.5), (nude:1.6)",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), giant fungal horror boss, towering mushroom monster, thick pale stalk body covered in moss and smaller mushrooms, huge red spotted mushroom cap on top, long root-like arms, glowing spores, menacing, full body, solo, centered, no humans"
+  },
+  {
+   "name": "cand_sporelord_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 8101,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, shadow, cropped, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (screen:1.6), (monitor:1.7), (picture frame:1.8), (gradient:1.4), (green leaves:1.4), (grass:1.5), (child:1.5), (girl:1.5), (nude:1.6)",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), giant fungal horror boss, towering mushroom monster, thick pale stalk body covered in moss and smaller mushrooms, huge red spotted mushroom cap on top, long root-like arms, glowing spores, menacing, full body, solo, centered, no humans"
+  },
+  {
+   "name": "cand_sporelord_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 8102,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, shadow, cropped, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (screen:1.6), (monitor:1.7), (picture frame:1.8), (gradient:1.4), (green leaves:1.4), (grass:1.5), (child:1.5), (girl:1.5), (nude:1.6)",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), giant fungal horror boss, towering mushroom monster, thick pale stalk body covered in moss and smaller mushrooms, huge red spotted mushroom cap on top, long root-like arms, glowing spores, menacing, full body, solo, centered, no humans"
+  }
+ ]
+}

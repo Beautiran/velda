@@ -1,0 +1,33 @@
+{
+ "style": "",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, anime, scenery, shadow, cropped, (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (monitor:1.7), (gradient:1.4), (nude:1.9), (naked:1.9), (skin:1.6), (breasts:1.9), (raincoat:1.9), (jacket:1.8), (coat:1.8), (buttons:1.8), (pockets:1.8), (zipper:1.7), (boots:1.8), (shoes:1.8), (legs:1.7), (feet:1.7), (clothing:1.4), (person:1.6), (human:1.6), (woman:1.6), (man:1.6), (horns:1.5), nsfw",
+ "jobs": [
+  {
+   "name": "cand_icewraith_0",
+   "w": 768,
+   "h": 1024,
+   "seed": 9200,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, anime, scenery, shadow, cropped, (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (monitor:1.7), (gradient:1.4), (nude:1.9), (naked:1.9), (skin:1.6), (breasts:1.9), (raincoat:1.9), (jacket:1.8), (coat:1.8), (buttons:1.8), (pockets:1.8), (zipper:1.7), (boots:1.8), (shoes:1.8), (legs:1.7), (feet:1.7), (clothing:1.4), (person:1.6), (human:1.6), (woman:1.6), (man:1.6), (horns:1.5), nsfw",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), ghost, wraith spirit, ethereal frozen specter, tattered pale blue shroud fading into icy mist wisps at the bottom, no legs, hovering, skeletal clawed hands reaching, hollow dark face with two glowing white eyes, frost crystals, translucent ice, undead, floating, full body, solo, centered, no humans"
+  },
+  {
+   "name": "cand_icewraith_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 9201,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, anime, scenery, shadow, cropped, (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (monitor:1.7), (gradient:1.4), (nude:1.9), (naked:1.9), (skin:1.6), (breasts:1.9), (raincoat:1.9), (jacket:1.8), (coat:1.8), (buttons:1.8), (pockets:1.8), (zipper:1.7), (boots:1.8), (shoes:1.8), (legs:1.7), (feet:1.7), (clothing:1.4), (person:1.6), (human:1.6), (woman:1.6), (man:1.6), (horns:1.5), nsfw",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), ghost, wraith spirit, ethereal frozen specter, tattered pale blue shroud fading into icy mist wisps at the bottom, no legs, hovering, skeletal clawed hands reaching, hollow dark face with two glowing white eyes, frost crystals, translucent ice, undead, floating, full body, solo, centered, no humans"
+  },
+  {
+   "name": "cand_icewraith_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 9202,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, anime, scenery, shadow, cropped, (dark background:1.6), (grey background:1.6), (white background:1.6), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (monitor:1.7), (gradient:1.4), (nude:1.9), (naked:1.9), (skin:1.6), (breasts:1.9), (raincoat:1.9), (jacket:1.8), (coat:1.8), (buttons:1.8), (pockets:1.8), (zipper:1.7), (boots:1.8), (shoes:1.8), (legs:1.7), (feet:1.7), (clothing:1.4), (person:1.6), (human:1.6), (woman:1.6), (man:1.6), (horns:1.5), nsfw",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), ghost, wraith spirit, ethereal frozen specter, tattered pale blue shroud fading into icy mist wisps at the bottom, no legs, hovering, skeletal clawed hands reaching, hollow dark face with two glowing white eyes, frost crystals, translucent ice, undead, floating, full body, solo, centered, no humans"
+  }
+ ]
+}

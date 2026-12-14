@@ -1,0 +1,104 @@
+{
+ "style": "(oil painting \\(medium\\):1.2), painterly, fantasy book illustration, medieval, dark fantasy, deep shadows, warm lantern light, rich colors, masterpiece",
+ "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky",
+ "jobs": [
+  {
+   "name": "cand18_release5_j",
+   "w": 1024,
+   "h": 704,
+   "seed": 10700,
+   "steps": 28,
+   "prompt": "1boy, solo, huge frost giant with pale blue skin and long white beard, (wearing a thick brown fur coat over a grey wool tunic:1.5), (fully clothed:1.4), leather boots, sitting heavily on the floor of a dark underground ice cave, eyes closed, gentle smile, an iron key on the floor, (pitch black cave behind him:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, bare chest, topless, shirtless, bare legs, barefoot, book, trees, forest, mountains, sky"
+  },
+  {
+   "name": "cand18_release5_k",
+   "w": 1024,
+   "h": 704,
+   "seed": 10701,
+   "steps": 28,
+   "prompt": "1boy, solo, huge frost giant with pale blue skin and long white beard, (wearing a thick brown fur coat over a grey wool tunic:1.5), (fully clothed:1.4), leather boots, sitting heavily on the floor of a dark underground ice cave, eyes closed, gentle smile, an iron key on the floor, (pitch black cave behind him:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, bare chest, topless, shirtless, bare legs, barefoot, book, trees, forest, mountains, sky"
+  },
+  {
+   "name": "cand18_release5_l",
+   "w": 1024,
+   "h": 704,
+   "seed": 10710,
+   "steps": 28,
+   "prompt": "1boy, solo, huge frost giant with pale blue skin and long white beard, (wearing a thick brown fur coat over a grey wool tunic:1.5), (fully clothed:1.4), leather boots, sitting heavily on the floor of a dark underground ice cave, eyes closed, gentle smile, an iron key on the floor, (pitch black cave behind him:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, bare chest, topless, shirtless, bare legs, barefoot, book, trees, forest, mountains, sky",
+   "init": "art_raw/story_release5.png",
+   "denoise": 0.62
+  },
+  {
+   "name": "cand18_release5_m",
+   "w": 1024,
+   "h": 704,
+   "seed": 10711,
+   "steps": 28,
+   "prompt": "1boy, solo, huge frost giant with pale blue skin and long white beard, (wearing a thick brown fur coat over a grey wool tunic:1.5), (fully clothed:1.4), leather boots, sitting heavily on the floor of a dark underground ice cave, eyes closed, gentle smile, an iron key on the floor, (pitch black cave behind him:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, bare chest, topless, shirtless, bare legs, barefoot, book, trees, forest, mountains, sky",
+   "init": "art_raw/story_release5.png",
+   "denoise": 0.7
+  },
+  {
+   "name": "cand18_arrive3_j",
+   "w": 1024,
+   "h": 704,
+   "seed": 10720,
+   "steps": 28,
+   "prompt": "underground fortress hall of red brick, faded red war banners, a row of (huge war drums with stretched pale rawhide skin tops and red rope lacing:1.6), wooden drumsticks, iron braziers, dark passage at the far end, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, barrels, casks",
+   "init": "art_raw/cand16_arrive3_c.png",
+   "denoise": 0.5
+  },
+  {
+   "name": "cand18_arrive3_k",
+   "w": 1024,
+   "h": 704,
+   "seed": 10721,
+   "steps": 28,
+   "prompt": "underground fortress hall of red brick, faded red war banners, a row of (huge war drums with stretched pale rawhide skin tops and red rope lacing:1.6), wooden drumsticks, iron braziers, dark passage at the far end, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, barrels, casks",
+   "init": "art_raw/cand16_arrive3_c.png",
+   "denoise": 0.58
+  },
+  {
+   "name": "cand18_arrive8_j",
+   "w": 1024,
+   "h": 704,
+   "seed": 10730,
+   "steps": 28,
+   "prompt": "(night:1.5), dark cottage kitchen lit by one lamp, (a lit oil lantern standing on the sill of a black night window:1.5), a large wooden table with (two tall wooden chairs:1.3), (empty bare plaster wall:1.5), crooked leaning beams, deep black shadows, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, teapot, daylight, bright window, shelves, paintings, picture frames, clock, sink"
+  },
+  {
+   "name": "cand18_arrive8_k",
+   "w": 1024,
+   "h": 704,
+   "seed": 10731,
+   "steps": 28,
+   "prompt": "(night:1.5), dark cottage kitchen lit by one lamp, (a lit oil lantern standing on the sill of a black night window:1.5), a large wooden table with (two tall wooden chairs:1.3), (empty bare plaster wall:1.5), crooked leaning beams, deep black shadows, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, teapot, daylight, bright window, shelves, paintings, picture frames, clock, sink"
+  },
+  {
+   "name": "cand18_arrive8_l",
+   "w": 1024,
+   "h": 704,
+   "seed": 10732,
+   "steps": 28,
+   "prompt": "(night:1.5), dark cottage kitchen lit by one lamp, (a lit oil lantern standing on the sill of a black night window:1.5), a large wooden table with (two tall wooden chairs:1.3), (empty bare plaster wall:1.5), crooked leaning beams, deep black shadows, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, teapot, daylight, bright window, shelves, paintings, picture frames, clock, sink"
+  },
+  {
+   "name": "cand18_arrive8_m",
+   "w": 1024,
+   "h": 704,
+   "seed": 10733,
+   "steps": 28,
+   "prompt": "(night:1.5), dark cottage kitchen lit by one lamp, (a lit oil lantern standing on the sill of a black night window:1.5), a large wooden table with (two tall wooden chairs:1.3), (empty bare plaster wall:1.5), crooked leaning beams, deep black shadows, (no humans:1.3)",
+   "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, paintbrush, computer, screen, (photorealistic:1.3), modern, electric lamp, floating objects, stairs going up, ascending staircase, window, bright opening, light at the end of the tunnel, daylight, sky, teapot, daylight, bright window, shelves, paintings, picture frames, clock, sink"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "style": "",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, ground, grass, shadow, cropped, out of frame, (pedestal:1.6), (stand:1.6), (base:1.6), (white background:1.5), (snow:1.3), (ice chunks:1.4)",
+ "jobs": [
+  {
+   "name": "mon_frostwolf",
+   "w": 1024,
+   "h": 768,
+   "seed": 7001,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, ground, grass, shadow, cropped, out of frame, (pedestal:1.6), (stand:1.6), (base:1.6), (white background:1.5), (snow:1.3), (ice chunks:1.4)",
+   "prompt": "(plain dark grey background:1.6), (simple background:1.5), isolated on dark grey, floating cutout, frost wolf, white and blue fur, icy fangs, glowing blue eyes, standing, front three-quarter view, full tail visible, full body, solo, centered, whole body visible with empty space around it, no humans"
+  },
+  {
+   "name": "mon_icewraith",
+   "w": 768,
+   "h": 1024,
+   "seed": 7002,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, ground, grass, shadow, cropped, out of frame, (pedestal:1.6), (stand:1.6), (base:1.6), (white background:1.5), (snow:1.3), (ice chunks:1.4)",
+   "prompt": "(plain dark grey background:1.6), (simple background:1.5), isolated on dark grey, floating cutout, ice wraith, ghostly spirit made of frost, pale blue hooded robe, glowing white eyes, ethereal, floating, solid body, ragged hem, full body, solo, centered, whole body visible with empty space around it, no humans"
+  }
+ ]
+}

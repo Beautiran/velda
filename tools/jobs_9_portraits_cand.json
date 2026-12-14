@@ -1,0 +1,87 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, dark fantasy, dramatic lighting, rich colors",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate",
+ "jobs": [
+  {
+   "name": "cand_indig_m_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 7023,
+   "steps": 24,
+   "prompt": "1boy, andean man, quechua, peruvian, (dark brown skin:1.3), high cheekbones, broad nose, dark eyes, straight shoulder-length black hair, clean shaven, 40 years old, warrior, steel breastplate over a plain dark red tunic, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, beard, feathers, headdress, headband, war paint, beads"
+  },
+  {
+   "name": "cand_indig_m_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 7034,
+   "steps": 24,
+   "prompt": "1boy, andean man, quechua, peruvian, (dark brown skin:1.3), high cheekbones, broad nose, dark eyes, straight shoulder-length black hair, clean shaven, 40 years old, warrior, steel breastplate over a plain dark red tunic, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, beard, feathers, headdress, headband, war paint, beads"
+  },
+  {
+   "name": "cand_indig_m_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 7045,
+   "steps": 24,
+   "prompt": "1boy, andean man, quechua, peruvian, (dark brown skin:1.3), high cheekbones, broad nose, dark eyes, straight shoulder-length black hair, clean shaven, 40 years old, warrior, steel breastplate over a plain dark red tunic, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, beard, feathers, headdress, headband, war paint, beads"
+  },
+  {
+   "name": "cand_indig_n_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 7023,
+   "steps": 24,
+   "prompt": "1other, androgynous person, quechua, peruvian, (dark brown skin:1.3), high cheekbones, broad nose, dark eyes, (short straight black hair:1.2), no makeup, 30 years old, wizard, plain teal robe, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, long hair, lipstick, makeup, feathers, headdress, beads"
+  },
+  {
+   "name": "cand_indig_n_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 7034,
+   "steps": 24,
+   "prompt": "1other, androgynous person, quechua, peruvian, (dark brown skin:1.3), high cheekbones, broad nose, dark eyes, (short straight black hair:1.2), no makeup, 30 years old, wizard, plain teal robe, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, long hair, lipstick, makeup, feathers, headdress, beads"
+  },
+  {
+   "name": "cand_indig_n_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 7045,
+   "steps": 24,
+   "prompt": "1other, androgynous person, quechua, peruvian, (dark brown skin:1.3), high cheekbones, broad nose, dark eyes, (short straight black hair:1.2), no makeup, 30 years old, wizard, plain teal robe, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, long hair, lipstick, makeup, feathers, headdress, beads"
+  },
+  {
+   "name": "cand_vit_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 7019,
+   "steps": 24,
+   "prompt": "1other, androgynous rogue, (dark brown skin:1.4), black african, short cropped black hair, 30 years old, plain face, no makeup, grey cloak, leather armor, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, lipstick, makeup, long hair"
+  },
+  {
+   "name": "cand_vit_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 7030,
+   "steps": 24,
+   "prompt": "1other, androgynous rogue, (dark brown skin:1.4), black african, short cropped black hair, 30 years old, plain face, no makeup, grey cloak, leather armor, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, lipstick, makeup, long hair"
+  },
+  {
+   "name": "cand_vit_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 7041,
+   "steps": 24,
+   "prompt": "1other, androgynous rogue, (dark brown skin:1.4), black african, short cropped black hair, 30 years old, plain face, no makeup, grey cloak, leather armor, adult, fully clothed, high collar, dignified, portrait, head and shoulders, front view, dark blue-grey background",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, caricature, paintbrush, brush, holding, hands, picture frame, white border, white background, midriff, large breasts, boobplate, white skin, pale skin, lipstick, makeup, long hair"
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "themes": [
+  {
+   "name": "Crypt",
+   "kind": "brick",
+   "wall": [
+    "#565b78",
+    "#666c8a",
+    "#484d68"
+   ],
+   "mortar": "#262a3a",
+   "bw": 16,
+   "floor": [
+    "#4a4c5c",
+    "#3e4050"
+   ],
+   "ceil": [
+    "#2c2e40",
+    "#24263a"
+   ],
+   "fog": [
+    8,
+    8,
+    18
+   ]
+  },
+  {
+   "name": "Sewers",
+   "kind": "brick",
+   "wall": [
+    "#4a6a52",
+    "#58785a",
+    "#3e5a46"
+   ],
+   "mortar": "#1e2c24",
+   "bw": 16,
+   "floor": [
+    "#3a4a40",
+    "#2e3c34"
+   ],
+   "ceil": [
+    "#26342c",
+    "#1e2a24"
+   ],
+   "fog": [
+    6,
+    16,
+    10
+   ],
+   "moss": true
+  },
+  {
+   "name": "Red Keep",
+   "kind": "brick",
+   "wall": [
+    "#8a3a30",
+    "#a04a3a",
+    "#722c28"
+   ],
+   "mortar": "#44201e",
+   "bw": 32,
+   "floor": [
+    "#8a7a40",
+    "#7a6a38"
+   ],
+   "ceil": [
+    "#4a2a22",
+    "#3c2018"
+   ],
+   "fog": [
+    20,
+    6,
+    4
+   ]
+  },
+  {
+   "name": "Caverns",
+   "kind": "rock",
+   "wall": [
+    "#6a5440",
+    "#7a6248",
+    "#584632"
+   ],
+   "mortar": "#3a2c20",
+   "bw": 16,
+   "floor": [
+    "#5a4a38",
+    "#4c3e2e"
+   ],
+   "ceil": [
+    "#3a2e22",
+    "#30261c"
+   ],
+   "fog": [
+    12,
+    8,
+    4
+   ]
+  },
+  {
+   "name": "Frozen Halls",
+   "kind": "brick",
+   "wall": [
+    "#8ab0d8",
+    "#9cc0e4",
+    "#7a9ec8"
+   ],
+   "mortar": "#587aa0",
+   "bw": 32,
+   "floor": [
+    "#a8c4e0",
+    "#90b0d0"
+   ],
+   "ceil": [
+    "#587aa0",
+    "#4a6a90"
+   ],
+   "fog": [
+    8,
+    18,
+    32
+   ]
+  },
+  {
+   "name": "Grotto",
+   "kind": "rock",
+   "wall": [
+    "#6a3a7a",
+    "#7a4a8a",
+    "#5a2a6a"
+   ],
+   "mortar": "#301840",
+   "bw": 16,
+   "floor": [
+    "#4a3a58",
+    "#3e304a"
+   ],
+   "ceil": [
+    "#2a1a38",
+    "#221430"
+   ],
+   "fog": [
+    18,
+    6,
+    26
+   ],
+   "moss": true
+  },
+  {
+   "name": "Forge",
+   "kind": "brick",
+   "wall": [
+    "#3a3236",
+    "#4a4044",
+    "#2e282c"
+   ],
+   "mortar": "#8a3a10",
+   "bw": 16,
+   "floor": [
+    "#3a3236",
+    "#2e282c"
+   ],
+   "ceil": [
+    "#241c20",
+    "#1c1418"
+   ],
+   "fog": [
+    30,
+    10,
+    4
+   ]
+  },
+  {
+   "name": "Sanctum",
+   "kind": "brick",
+   "wall": [
+    "#2a2430",
+    "#38303e",
+    "#201a26"
+   ],
+   "mortar": "#6a1020",
+   "bw": 32,
+   "floor": [
+    "#2a2430",
+    "#201a26"
+   ],
+   "ceil": [
+    "#160e18",
+    "#10080f"
+   ],
+   "fog": [
+    24,
+    4,
+    10
+   ]
+  }
+ ],
+ "enemies": {
+  "rat": {
+   "name": "Giant Rat",
+   "arch": "beast",
+   "boss": false
+  },
+  "skeleton": {
+   "name": "Skeleton",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "kobold": {
+   "name": "Kobold",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "boneWarden": {
+   "name": "Bone Warden",
+   "arch": "humanoid",
+   "boss": true
+  },
+  "slime": {
+   "name": "Green Slime",
+   "arch": "blob",
+   "boss": false
+  },
+  "ratman": {
+   "name": "Ratman",
+   "arch": "beast",
+   "boss": false
+  },
+  "zombie": {
+   "name": "Swamp Zombie",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "oozeKing": {
+   "name": "Ooze King",
+   "arch": "blob",
+   "boss": true
+  },
+  "goblin": {
+   "name": "Goblin",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "hobgoblin": {
+   "name": "Hobgoblin",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "wolf": {
+   "name": "Dire Wolf",
+   "arch": "beast",
+   "boss": false
+  },
+  "warlord": {
+   "name": "Goblin Warlord",
+   "arch": "humanoid",
+   "boss": true
+  },
+  "cavespider": {
+   "name": "Cave Spider",
+   "arch": "spider",
+   "boss": false
+  },
+  "bear": {
+   "name": "Cave Bear",
+   "arch": "beast",
+   "boss": false
+  },
+  "troglodyte": {
+   "name": "Troglodyte",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "broodmother": {
+   "name": "Broodmother",
+   "arch": "spider",
+   "boss": true
+  },
+  "icewraith": {
+   "name": "Ice Wraith",
+   "arch": "ghost",
+   "boss": false
+  },
+  "frostwolf": {
+   "name": "Frost Wolf",
+   "arch": "beast",
+   "boss": false
+  },
+  "frozenDead": {
+   "name": "Frozen Dead",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "frostGiant": {
+   "name": "Frost Giant",
+   "arch": "humanoid",
+   "boss": true
+  },
+  "sporeSlime": {
+   "name": "Spore Slime",
+   "arch": "blob",
+   "boss": false
+  },
+  "myconid": {
+   "name": "Myconid",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "venomspider": {
+   "name": "Venom Spider",
+   "arch": "spider",
+   "boss": false
+  },
+  "sporeLord": {
+   "name": "Spore Lord",
+   "arch": "humanoid",
+   "boss": true
+  },
+  "fireImp": {
+   "name": "Fire Imp",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "lavaSlime": {
+   "name": "Lava Slime",
+   "arch": "blob",
+   "boss": false
+  },
+  "golem": {
+   "name": "Iron Golem",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "forgeTyrant": {
+   "name": "Forge Tyrant",
+   "arch": "humanoid",
+   "boss": true
+  },
+  "wraith": {
+   "name": "Wraith",
+   "arch": "ghost",
+   "boss": false
+  },
+  "demon": {
+   "name": "Demon",
+   "arch": "humanoid",
+   "boss": false
+  },
+  "watcher": {
+   "name": "Watcher",
+   "arch": "eye",
+   "boss": false
+  },
+  "lichKing": {
+   "name": "Lich King",
+   "arch": "humanoid",
+   "boss": true
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "classic 1990s fantasy computer role-playing game art, painted illustration, dark fantasy, rich colors, dramatic lighting, highly detailed, digital painting",
+  "negative": "text, watermark, signature, logo, frame, border, multiple characters, cropped, out of frame, blurry, lowres, deformed, extra limbs, nsfw, anime, cartoon, chibi",
+  "jobs": [
+    {"name": "pilot_monster_warlord", "w": 768, "h": 1024, "seed": 11,
+     "prompt": "orc warlord, green skin, horned iron helmet, red armor, holding a large axe, snarling, standing, front view facing the viewer, full body, solo, plain flat bright green background"},
+    {"name": "pilot_wall_redbrick", "w": 768, "h": 768, "seed": 12,
+     "prompt": "seamless tileable texture, old dungeon wall made of rough red bricks and mortar, flat front view, orthographic, no perspective, no shadows cast, even lighting, stone wall surface only"},
+    {"name": "pilot_item_sword", "w": 768, "h": 768, "seed": 13,
+     "prompt": "single steel longsword with a leather wrapped grip and brass crossguard, game inventory item icon, isolated object centered, plain flat dark background, no hands"},
+    {"name": "pilot_hero_fighter", "w": 768, "h": 1024, "seed": 14,
+     "prompt": "portrait of a human female fighter, short brown hair, steel plate armor with a red tabard, determined look, bust shot, front view facing the viewer, plain dark blue background"}
+  ]
+}

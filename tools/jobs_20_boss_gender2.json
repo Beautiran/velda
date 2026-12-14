@@ -1,0 +1,60 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, visible brush strokes, traditional media, dark fantasy, dramatic lighting, rich colors, concept art",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+ "jobs": [
+  {
+   "name": "cand20_warlord_d",
+   "w": 768,
+   "h": 1024,
+   "seed": 11100,
+   "steps": 28,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, 1girl, elderly (female goblin general:1.4), weathered face, (green skin:1.3), long pointed ears, (long grey braids:1.3), fierce scowl, horned iron helmet, (heavy full plate armor with chainmail:1.4), (thick leather trousers:1.4), steel greaves, heavy boots, tattered red cape, (huge battle axe:1.3), broad imposing stance, orc warlord armor, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "cand20_forgeTyrant_d",
+   "w": 768,
+   "h": 1024,
+   "seed": 11110,
+   "steps": 28,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, 1girl, (female fire demon blacksmith tyrant:1.4), adult woman, (dark skin covered in glowing orange molten cracks:1.5), glowing orange eyes, horned black iron helmet, (heavy black plate armor covering chest arms and legs:1.5), (thick dark trousers:1.3), steel greaves, heavy boots, leather blacksmith apron over the armor, (giant forge hammer wreathed in flame:1.3), embers, menacing, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "cand20_warlord_e",
+   "w": 768,
+   "h": 1024,
+   "seed": 11101,
+   "steps": 28,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, 1girl, elderly (female goblin general:1.4), weathered face, (green skin:1.3), long pointed ears, (long grey braids:1.3), fierce scowl, horned iron helmet, (heavy full plate armor with chainmail:1.4), (thick leather trousers:1.4), steel greaves, heavy boots, tattered red cape, (huge battle axe:1.3), broad imposing stance, orc warlord armor, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "cand20_forgeTyrant_e",
+   "w": 768,
+   "h": 1024,
+   "seed": 11111,
+   "steps": 28,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, 1girl, (female fire demon blacksmith tyrant:1.4), adult woman, (dark skin covered in glowing orange molten cracks:1.5), glowing orange eyes, horned black iron helmet, (heavy black plate armor covering chest arms and legs:1.5), (thick dark trousers:1.3), steel greaves, heavy boots, leather blacksmith apron over the armor, (giant forge hammer wreathed in flame:1.3), embers, menacing, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "cand20_warlord_f",
+   "w": 768,
+   "h": 1024,
+   "seed": 11102,
+   "steps": 28,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, 1girl, elderly (female goblin general:1.4), weathered face, (green skin:1.3), long pointed ears, (long grey braids:1.3), fierce scowl, horned iron helmet, (heavy full plate armor with chainmail:1.4), (thick leather trousers:1.4), steel greaves, heavy boots, tattered red cape, (huge battle axe:1.3), broad imposing stance, orc warlord armor, full body, solo, front view facing the viewer"
+  },
+  {
+   "name": "cand20_forgeTyrant_f",
+   "w": 768,
+   "h": 1024,
+   "seed": 11112,
+   "steps": 28,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo, scenery, detailed background, background, wall, floor, ground, pipe, tunnel, grass, shadow, cast shadow, male, man, beard, muscular male, bare chest, cleavage, bare midriff, bikini armor, revealing clothes, bare thighs, bare legs, bare thighs, bare skin, bare arms, skirt, loincloth, side slit, high heels, sandals, pedestal, round base, platform, miniature figurine, sexy",
+   "prompt": "(white background:1.4), (simple background:1.3), isolated on white, 1girl, (female fire demon blacksmith tyrant:1.4), adult woman, (dark skin covered in glowing orange molten cracks:1.5), glowing orange eyes, horned black iron helmet, (heavy black plate armor covering chest arms and legs:1.5), (thick dark trousers:1.3), steel greaves, heavy boots, leather blacksmith apron over the armor, (giant forge hammer wreathed in flame:1.3), embers, menacing, full body, solo, front view facing the viewer"
+  }
+ ]
+}

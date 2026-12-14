@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#0c0e1a">
+    <title>Velda - Dungeons of Velda</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="wide">
+    <section id="title" class="screen">
+        <h1>VELDA</h1>
+        <div class="sub">The Eight Depths</div>
+        <div id="titlebtns"></div>
+    </section>
+
+    <section id="create" class="screen hidden">
+        <h2>Gather your party</h2>
+        <div id="createGrid"></div>
+        <div class="createbar">
+            <button id="createBack" class="chip">Back</button>
+            <button id="createRandom" class="chip">Randomize party</button>
+            <button id="beginBtn" class="big">Begin the descent</button>
+        </div>
+    </section>
+
+    <section id="game" class="hidden">
+        <div id="viewbox">
+            <canvas id="view"></canvas>
+            <canvas id="compass" width="140" height="74"></canvas>
+            <div id="hudbar"><span id="lvlname"></span><span id="keyicon">no key</span></div>
+            <div id="banner" class="hidden"></div>
+            <div id="speech" class="hidden"></div>
+        </div>
+        <div id="party"></div>
+        <div id="minimap" title="Open the big map (M)"><canvas></canvas></div>
+        <div id="btnrow">
+            <button id="bBag">Bag</button>
+            <button id="bMap">Map</button>
+            <button id="bAuto">Auto: OFF</button>
+            <button id="bMenu">Camp</button>
+        </div>
+        <div id="controls">
+            <div id="navcol">
+                <div id="pad"></div>
+            </div>
+            <div id="log"></div>
+        </div>
+    </section>
+
+    <div id="camp" class="overlay hidden"></div>
+    <div id="sheet" class="overlay hidden"></div>
+    <div id="mapov" class="overlay hidden"></div>
+    <div id="menu" class="overlay hidden"></div>
+    <div id="endov" class="overlay hidden"></div>
+    <div id="journal" class="overlay hidden"></div>
+    <div id="story" class="overlay hidden"></div>
+    <div id="toast"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/art.js"></script>
+    <script src="js/dungeon.js"></script>
+    <script src="js/engine.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/assets.js"></script>
+    <script src="js/story.js"></script>
+    <script src="js/save.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/camp.js"></script>
+    <script src="js/storyui.js"></script>
+</body>
+</html>

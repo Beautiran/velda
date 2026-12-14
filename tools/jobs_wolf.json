@@ -1,0 +1,15 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, visible brush strokes, traditional media, dark fantasy, dramatic lighting, rich colors, concept art",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+ "jobs": [
+  {
+   "name": "mon_wolf",
+   "w": 1024,
+   "h": 768,
+   "seed": 4201,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, ground, grass, shadow, cropped, out of frame, cut off tail, tail cut off",
+   "prompt": "(white background:1.6), (simple background:1.5), isolated on white, floating cutout, dire wolf, huge grey wolf, snarling, fangs, whole body visible with the full tail, small figure centered with plenty of empty white space around it, front three-quarter view, no humans"
+  }
+ ]
+}

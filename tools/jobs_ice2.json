@@ -1,0 +1,15 @@
+{
+ "style": "",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, shadow, cropped, out of frame, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.5), (floor:1.6), (ground:1.6), (gradient:1.4), (snow:1.3)",
+ "jobs": [
+  {
+   "name": "mon_frostwolf",
+   "w": 1024,
+   "h": 768,
+   "seed": 7101,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, detailed background, shadow, cropped, out of frame, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.5), (floor:1.6), (ground:1.6), (gradient:1.4), (snow:1.3)",
+   "prompt": "(simple background:1.5), (green background:1.7), (flat bright green screen background:1.6), isolated on bright green, frost wolf, white and blue fur, icy fangs, glowing blue eyes, standing, front three-quarter view, full tail visible, full body, solo, centered, empty space around it, no humans"
+  }
+ ]
+}

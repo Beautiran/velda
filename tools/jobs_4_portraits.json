@@ -1,0 +1,294 @@
+{
+ "style": "fantasy illustration, oil painting, painterly, visible brush strokes, traditional media, dark fantasy, dramatic lighting, rich colors, concept art",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+ "jobs": [
+  {
+   "name": "por_fighter_0",
+   "w": 768,
+   "h": 1024,
+   "seed": 900,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, fighter, light skin, long brown hair, steel plate armor and a red tabard, scar on the cheek, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 901,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, fighter, dark skin, short black hair, chainmail coif and a round helmet, stern, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 902,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, fighter, tan skin, red hair, heavy plate armor with a plumed helmet, grim, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 903,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, fighter, light skin, blond hair, leather and steel armor, battered, scar, short hair, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_4",
+   "w": 768,
+   "h": 1024,
+   "seed": 904,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, fighter, dark skin, black braided hair, silver plate armor, noble, confident, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_5",
+   "w": 768,
+   "h": 1024,
+   "seed": 905,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, fighter, tan skin, dark curly hair, dwarf-like stocky warrior with a braided beard and iron helm, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_6",
+   "w": 768,
+   "h": 1024,
+   "seed": 906,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, fighter, light skin, short silver hair, plate armor with a blue cloak, determined, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_fighter_7",
+   "w": 768,
+   "h": 1024,
+   "seed": 907,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, fighter, light skin, grey hair, viking style warrior with a horned helmet and a fur cloak, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_0",
+   "w": 768,
+   "h": 1024,
+   "seed": 908,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, cleric, light skin, long brown hair, white and gold robes with a holy symbol, kind face, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 909,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, cleric, dark skin, short black hair, chainmail under a white tabard with a sun symbol, calm, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 910,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, cleric, tan skin, red hair, hooded green and gold priest robes, serene, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 911,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, cleric, light skin, blond hair, plate armor with a holy symbol and a white cloak, devout, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_4",
+   "w": 768,
+   "h": 1024,
+   "seed": 912,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, cleric, dark skin, black braided hair, elderly priest with a white beard and blue robes, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_5",
+   "w": 768,
+   "h": 1024,
+   "seed": 913,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, cleric, tan skin, dark curly hair, young acolyte in white robes with a golden circlet, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_6",
+   "w": 768,
+   "h": 1024,
+   "seed": 914,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, cleric, light skin, short silver hair, grey robes with a silver holy symbol, wise, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_cleric_7",
+   "w": 768,
+   "h": 1024,
+   "seed": 915,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, cleric, light skin, grey hair, battle priest in chainmail and a hood, stern, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_0",
+   "w": 768,
+   "h": 1024,
+   "seed": 916,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, mage, light skin, long brown hair, blue wizard robes and a pointed hat, long beard, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 917,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, mage, dark skin, short black hair, purple hooded robes, glowing eyes, mysterious, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 918,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, mage, tan skin, red hair, red robes with gold embroidery, circlet, confident, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 919,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, mage, light skin, blond hair, dark grey robes with a high collar, pale, intense, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_4",
+   "w": 768,
+   "h": 1024,
+   "seed": 920,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, mage, dark skin, black braided hair, green robes with leaves and a wooden amulet, nature mage, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_5",
+   "w": 768,
+   "h": 1024,
+   "seed": 921,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, mage, tan skin, dark curly hair, elderly wizard with white hair and a starry cloak, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_6",
+   "w": 768,
+   "h": 1024,
+   "seed": 922,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, mage, light skin, short silver hair, young apprentice in blue robes holding a glowing orb, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_mage_7",
+   "w": 768,
+   "h": 1024,
+   "seed": 923,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, mage, light skin, grey hair, black robes with silver runes, sharp features, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_0",
+   "w": 768,
+   "h": 1024,
+   "seed": 924,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, rogue, light skin, long brown hair, dark hooded leather armor, half-covered face, sharp eyes, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_1",
+   "w": 768,
+   "h": 1024,
+   "seed": 925,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, rogue, dark skin, short black hair, green leather armor with a hood, smirking, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_2",
+   "w": 768,
+   "h": 1024,
+   "seed": 926,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, rogue, tan skin, red hair, black leather with a scarf over the face, dark skin, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_3",
+   "w": 768,
+   "h": 1024,
+   "seed": 927,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, rogue, light skin, blond hair, brown leather armor with a feathered cap, cheerful, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_4",
+   "w": 768,
+   "h": 1024,
+   "seed": 928,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, rogue, dark skin, black braided hair, grey hooded cloak with daggers on the shoulders, grim, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_5",
+   "w": 768,
+   "h": 1024,
+   "seed": 929,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, rogue, tan skin, dark curly hair, red bandana and leather vest, scar, grin, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_6",
+   "w": 768,
+   "h": 1024,
+   "seed": 930,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1girl, rogue, light skin, short silver hair, dark purple hood and leather, pale, calm, portrait, upper body, front view, simple background, dark blue-grey background"
+  },
+  {
+   "name": "por_rogue_7",
+   "w": 768,
+   "h": 1024,
+   "seed": 931,
+   "steps": 24,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture, glow, halo",
+   "prompt": "1boy, rogue, light skin, grey hair, ragged hood with a mask, lean face, intense, portrait, upper body, front view, simple background, dark blue-grey background"
+  }
+ ]
+}

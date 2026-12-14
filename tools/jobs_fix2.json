@@ -1,0 +1,46 @@
+{
+ "style": "painting, textured, painterly",
+ "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, chibi, perspective, scene, building, arch, window, door, people, creature, object, lamp, computer, monitor, screen, mushroom, mushrooms, plant, plants, flower",
+ "jobs": [
+  {
+   "name": "tex_wall_grotto",
+   "w": 768,
+   "h": 768,
+   "seed": 308,
+   "steps": 26,
+   "denoise": 0.62,
+   "init": "art_raw/init/wall_grotto.png",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, chibi, perspective, scene, building, arch, window, door, people, creature, object, lamp, computer, monitor, screen, mushroom, mushrooms, plant, plants, flower",
+   "prompt": "purple rocky cave wall with faint glowing purple moss, flat rock surface, no mushrooms, no plants, flat texture, front view, even lighting, no objects"
+  },
+  {
+   "name": "tex_floor_grotto",
+   "w": 768,
+   "h": 768,
+   "seed": 309,
+   "steps": 26,
+   "denoise": 0.6,
+   "init": "art_raw/init/floor_grotto.png",
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, blurry, lowres, deformed, nsfw, anime, chibi, perspective, scene, building, arch, window, door, people, creature, object, lamp, computer, monitor, screen, mushroom, mushrooms, plant, plants, flower",
+   "prompt": "dark purple stone floor with moss patches, flat surface, no mushrooms, flat texture, front view, even lighting, no objects"
+  },
+  {
+   "name": "cand_frostwolf_0",
+   "w": 1024,
+   "h": 768,
+   "seed": 7200,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, shadow, cropped, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.5), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (screen:1.6), (monitor:1.7), (picture frame:1.8), (backdrop stand:1.6), (gradient:1.4), (snow:1.3)",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), frost wolf, white and blue fur, icy fangs, glowing blue eyes, standing, front three-quarter view, full tail visible, full body, solo, centered, no humans"
+  },
+  {
+   "name": "cand_frostwolf_1",
+   "w": 1024,
+   "h": 768,
+   "seed": 7201,
+   "steps": 26,
+   "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, logo, border, multiple characters, blurry, lowres, deformed, nsfw, anime, scenery, shadow, cropped, (pedestal:1.6), (stand:1.6), (base:1.6), (dark background:1.6), (grey background:1.6), (white background:1.5), (floor:1.6), (ground:1.6), (frame:1.8), (panel:1.7), (screen:1.6), (monitor:1.7), (picture frame:1.8), (backdrop stand:1.6), (gradient:1.4), (snow:1.3)",
+   "prompt": "(simple background:1.5), (green background:1.8), (solid bright green background filling the whole image edge to edge:1.7), frost wolf, white and blue fur, icy fangs, glowing blue eyes, standing, front three-quarter view, full tail visible, full body, solo, centered, no humans"
+  }
+ ]
+}

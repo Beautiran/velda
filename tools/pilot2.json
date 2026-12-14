@@ -1,0 +1,14 @@
+{
+  "style": "fantasy illustration, oil painting, painterly, visible brush strokes, traditional media, dark fantasy, dramatic lighting, rich colors, concept art",
+  "negative": "photo, photograph, photorealistic, realistic, 3d render, text, watermark, signature, logo, frame, border, multiple characters, cropped, blurry, lowres, deformed, extra limbs, nsfw, anime, chibi, computer, monitor, screen, keyboard, desk, room, furniture",
+  "jobs": [
+    {"name": "p2_monster_warlord", "w": 768, "h": 1024, "seed": 21,
+     "prompt": "1boy, orc warlord, green skin, horned iron helmet, red armor, holding a large axe, snarling, standing, front view, full body, solo, simple background, white background"},
+    {"name": "p2_wall_redbrick", "w": 768, "h": 768, "seed": 22, "init": "art_raw/init/redbrick.png", "denoise": 0.6, "steps": 28,
+     "prompt": "close up of an old red brick wall, rough weathered bricks, cracked mortar, chipped edges, soot stains, flat texture, front view, no objects"},
+    {"name": "p2_item_sword", "w": 768, "h": 768, "seed": 23,
+     "prompt": "no humans, a single steel longsword, brass crossguard, leather grip, object focus, centered, simple background, dark grey background"},
+    {"name": "p2_hero_fighter", "w": 768, "h": 1024, "seed": 24,
+     "prompt": "1girl, human fighter, short brown hair, steel plate armor, red tabard, determined, portrait, upper body, front view, simple background, dark blue background"}
+  ]
+}

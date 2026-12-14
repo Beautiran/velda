@@ -1,0 +1,38 @@
+{
+ "style": "(oil painting \\(medium\\):1.2), painterly, fantasy book illustration, medieval, dark fantasy, deep shadows, warm lantern light, rich colors, masterpiece",
+ "negative": "photo, photograph, photorealistic, 3d render, text, letters, watermark, signature, logo, frame, border, blurry, lowres, deformed, extra limbs, extra fingers, nsfw, nude, naked, cleavage, bare shoulders, bare chest, revealing clothes, child, loli, shota, anime, chibi, caricature, gore, blood, modern, modern clothes, electric lamp, mask on face, ornate frame, 2girls, two women, three people, blue hair, bald, shaved head, albino, white skin, grey skin, corpse, undead, vampire, old man",
+ "jobs": [
+  {
+   "name": "story_intro2_n1",
+   "w": 1024,
+   "h": 704,
+   "seed": 9801,
+   "steps": 26,
+   "prompt": "1boy, 1girl, standing close together in a medieval cottage doorway at night, snow. (dark-skinned female:1.5), (black woman:1.3), black braided hair, blue hooded cloak, worried sad expression. Facing her her husband, a young (man:1.3) with (thick auburn hair:1.4) and a short auburn beard, warm ruddy tan complexion, brown wool coat, friendly puzzled smile. one oil lantern, medium shot, fully clothed"
+  },
+  {
+   "name": "story_intro2_n2",
+   "w": 1024,
+   "h": 704,
+   "seed": 9802,
+   "steps": 26,
+   "prompt": "1boy, 1girl, standing close together in a medieval cottage doorway at night, snow. (dark-skinned female:1.5), (black woman:1.3), black braided hair, blue hooded cloak, worried sad expression. Facing her her husband, a young (man:1.3) with (thick auburn hair:1.4) and a short auburn beard, warm ruddy tan complexion, brown wool coat, friendly puzzled smile. one oil lantern, medium shot, fully clothed"
+  },
+  {
+   "name": "story_end3_n1",
+   "w": 1024,
+   "h": 704,
+   "seed": 9811,
+   "steps": 26,
+   "prompt": "1boy, 1girl, husband and wife hugging tightly, laughing, medium shot, (dark-skinned female:1.5) with black braided hair and blue cloak, and a young (man:1.3) with (thick auburn hair:1.4) and a short auburn beard, warm ruddy tan complexion, brown wool coat, medieval town square, bell tower, spring blossom, sunny morning, fully clothed"
+  },
+  {
+   "name": "story_end3_n2",
+   "w": 1024,
+   "h": 704,
+   "seed": 9812,
+   "steps": 26,
+   "prompt": "1boy, 1girl, husband and wife hugging tightly, laughing, medium shot, (dark-skinned female:1.5) with black braided hair and blue cloak, and a young (man:1.3) with (thick auburn hair:1.4) and a short auburn beard, warm ruddy tan complexion, brown wool coat, medieval town square, bell tower, spring blossom, sunny morning, fully clothed"
+  }
+ ]
+}
