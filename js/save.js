@@ -7,7 +7,11 @@ const SLOT_COUNT = 4;
 
 const Save = (() => {
     const DEV = 'velda_device_id', LEGACY = 'velda_save_v1';
-    const KEY = (n) => `velda_slot_${n}`;
+    // inside SVOPortal the game is served from /velda/: the portal keeps the saves, one set per account
+    const PORTAL = location.pathname.startsWith('/velda/');
+    const API = PORTAL ? '/api/velda/' : 'api/';
+    const WHO = (PORTAL && new URLSearchParams(location.search).get('who')) || '';
+    const KEY = (n) => `velda_slot_${WHO ? WHO + '_' : ''}${n}`;
     let device = localStorage.getItem(DEV);
     if (!device) { device = Math.random().toString(36).slice(2, 10); localStorage.setItem(DEV, device); }
     let serverOk = null;          // null unknown, true reachable, false not available
@@ -15,7 +19,7 @@ const Save = (() => {
 
     // the first version kept one save: it becomes slot 1
     (function migrate() {
-        const old = localStorage.getItem(LEGACY);
+        const old = !PORTAL && localStorage.getItem(LEGACY);
         if (!old) return;
         if (!localStorage.getItem(KEY(1))) {
             try { const s = JSON.parse(old); s.slot = 1; localStorage.setItem(KEY(1), JSON.stringify(s)); } catch (e) { /* ignore a broken old save */ }
@@ -32,7 +36,7 @@ const Save = (() => {
     }
     async function pullServer(n) {
         try {
-            const r = await fetch(`api/save?slot=${n}`, { cache: 'no-store' });
+            const r = await fetch(`${API}save?slot=${n}`, { cache: 'no-store' });
             if (r.status === 404 || r.status === 204) { serverOk = true; return null; }
             if (!r.ok) throw new Error(r.status);
             serverOk = true;
@@ -41,14 +45,14 @@ const Save = (() => {
     }
     async function pushServer(save) {
         try {
-            const r = await fetch(`api/save?slot=${save.slot}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(save) });
+            const r = await fetch(`${API}save?slot=${save.slot}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(save) });
             serverOk = r.ok || r.status === 409;
         } catch (e) { serverOk = false; }
         return serverOk;
     }
     async function serverSlots() {
         try {
-            const r = await fetch('api/slots', { cache: 'no-store' });
+            const r = await fetch(`${API}slots`, { cache: 'no-store' });
             if (!r.ok) throw new Error(r.status);
             serverOk = true;
             return await r.json();
@@ -100,7 +104,7 @@ const Save = (() => {
         flush() {
             for (let n = 1; n <= SLOT_COUNT; n++) {
                 clearTimeout(timers[n]);
-                if (pending[n]) { const s = pending[n]; pending[n] = null; try { fetch(`api/save?slot=${n}`, { method: 'PUT', body: JSON.stringify(s), keepalive: true }); } catch (e) { /* ignore */ } }
+                if (pending[n]) { const s = pending[n]; pending[n] = null; try { fetch(`${API}save?slot=${n}`, { method: 'PUT', body: JSON.stringify(s), keepalive: true }); } catch (e) { /* ignore */ } }
             }
         },
         // is there something newer in this slot on the server than what this session has?
@@ -111,7 +115,7 @@ const Save = (() => {
         async remove(n) {
             localStorage.removeItem(KEY(n));
             pending[n] = null; clearTimeout(timers[n]);
-            try { await fetch(`api/save?slot=${n}`, { method: 'DELETE' }); } catch (e) { /* offline: only the local copy is gone */ }
+            try { await fetch(`${API}save?slot=${n}`, { method: 'DELETE' }); } catch (e) { /* offline: only the local copy is gone */ }
         }
     };
 })();
